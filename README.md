@@ -1,6 +1,8 @@
 # 🚍 Karachi Smart Transit System (KSTS)
 
-![KSTS Banner](./banner.png)
+<p align="center">
+  <img src="./banner.png" alt="KSTS Banner" width="700"/>
+</p>
 
 ## 📌 Overview
 **Karachi Smart Transit System (KSTS)** is a Software Design and Analysis project focused on modeling and optimizing public transportation in Karachi.
