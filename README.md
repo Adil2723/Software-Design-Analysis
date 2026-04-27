@@ -1,5 +1,7 @@
 # 🚍 Karachi Smart Transit System (KSTS)
 
+![KSTS Banner](./banner.png)
+
 ## 📌 Overview
 **Karachi Smart Transit System (KSTS)** is a Software Design and Analysis project focused on modeling and optimizing public transportation in Karachi.
 
@@ -74,16 +76,12 @@ Defines system structure with classes, attributes, methods, and relationships.
 ---
 
 ### 4. Activity Diagrams
-Describe workflows and user actions.
-
 - Passenger Booking Flow
 - Driver Ticket Validation
 
 ---
 
 ### 5. Sequence Diagrams
-Show interaction between components over time.
-
 - Passenger Trip Booking
 - Admin Trip Management
 - Real-Time Bus Tracking
@@ -91,8 +89,6 @@ Show interaction between components over time.
 ---
 
 ### 6. Deployment Diagram
-Illustrates physical system deployment.
-
 **Components:**
 - Client (Browser / React App)
 - Application Server (Flask)
@@ -101,8 +97,6 @@ Illustrates physical system deployment.
 ---
 
 ### 7. Timing Diagrams
-Represents system behavior over time.
-
 - Trip Scheduling
 - Booking Flow
 - Real-Time Tracking Updates
@@ -113,53 +107,41 @@ Represents system behavior over time.
 
 ### Logical View
 - Object-oriented structure (Class Diagram)
-- Defines core system entities and relationships
 
 ### Process View
-- Handles concurrency (booking, payments)
-- Real-time updates using WebSockets
-- Background tasks (notifications, tracking)
+- Concurrency handling (booking, payments)
+- Real-time updates via WebSockets
 
 ### Development View
-- Organized into layers:
-  - Presentation Layer
-  - Application Layer
-  - Domain Layer
-  - Data Layer
+- Layered architecture:
+  - Presentation
+  - Application
+  - Domain
+  - Data
 
 ### Physical View
 - 3-Tier Architecture:
-  - Client Tier (Frontend)
-  - Application Tier (Backend)
-  - Data Tier (Database)
+  - Client Tier
+  - Application Tier
+  - Data Tier
 
 ### +1 Use Case View
-- Captures system functionality from user perspective
+- System functionality from user perspective
 
 ---
 
 ## ⚙️ Key Concepts Used
 
-- UML Modeling (Use Case, Class, Sequence, Activity, Deployment, Timing)
-- Object-Oriented Design (Inheritance, Composition, Aggregation)
+- UML Modeling
+- Object-Oriented Design
 - Layered Architecture
 - 3-Tier Architecture
 - Real-Time Systems (WebSockets)
 - Database Design & ORM
-- Agile Development Methodology
-
----
-
-## 📚 References
-- UML 2.5.1 Specification
-- React Documentation
-- Flask Documentation
-- MySQL Documentation
-- SQLAlchemy ORM
-- WebSocket Protocol (RFC 6455)
+- Agile Methodology
 
 ---
 
 ## 📌 Note
-This repository focuses on **software design and system modeling only**.  
-Implementation code is not included.
+This repository focuses on **design and modeling only**.  
+No implementation code is included.
